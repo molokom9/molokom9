@@ -1,19 +1,25 @@
-# Hello friend, I'm molokom9
+# Hello, friend.
 
 ```bash
 ┌──(molokom9㉿kali)-[~]
 └─$ whoami
 cyber_security_enthusiast_&_python_developer
-```
-I am a developer and security enthusiast focused on Web Reconnaissance,
-Security Automation, and Python frameworks. I also create games and build web applications
+
+    "The world itself's just one big hoax."
+
+I am a developer and security enthusiast.
+I focus on Web Recon, Security Automation, and Python frameworks. I also create games.
 
 🚀 My Projects & Links:
 
-    🎮 Games: qwile-gamess.itch.io — Play my games.
+🎮 Games: https://qwile-gamess.itch.io
+💻 Qwile Software: https://qwile.pythonanywhere.com
+🐙 GitHub: https://github.com/molokom9
+✈️ Telegram: https://t.me/Qwile_Games
+🛡️ Tech Stack
 
-    💻 Qwile Software: qwile.pythonanywhere.com — My web app and Qchan.
+    OS: Kali Linux, Bash
 
-    🐙 GitHub: github.com/molokom9 — My code and tools.
+    Focus: Web Recon, OSINT, Educational Security Tools
 
-    ✈️ Telegram: @Qwile_Games — Join my channel.
+    Code: Python 3, C#
