@@ -23,9 +23,9 @@ I focus on Web Recon, Security Automation, and Python frameworks. I also create 
     Focus: Web Recon, OSINT, Educational Security Tools
 
     Code: Python 3, C#
-
-    ## 📊 GitHub Stats
 ```
+ 📊 GitHub Stats
+
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=molokom9&show_icons=true&theme=radical&hide_border=true&bg_color=00000000" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=molokom9&layout=compact&theme=radical&hide_border=true&bg_color=00000000" alt="Top Languages" />
