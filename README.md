@@ -1,4 +1,4 @@
-# Hi there, I'm molokom9! 👋
+# Hello friend, I'm molokom9
 
 ```bash
 ┌──(molokom9㉿kali)-[~]
