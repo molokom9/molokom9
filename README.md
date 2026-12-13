@@ -1,4 +1,4 @@
-# Hello, friend.
+# Hello, friend
 
 ```bash
 ┌──(molokom9㉿kali)-[~]
