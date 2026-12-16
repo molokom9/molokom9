@@ -1,7 +1,7 @@
 # Hello, friend
 
 ```bash
-┌──(molokom9㉿kali)-[~]
+┌──(molokom9㉿debian)-[~]
 └─$ whoami
 cyber_security_enthusiast_&_python_developer
 
@@ -18,7 +18,7 @@ I focus on Web Recon, Security Automation, and Python frameworks. I also create 
 ✈️ Telegram: https://t.me/Qwile_Games
 🛡️ Tech Stack
 
-    OS: Kali Linux, Bash
+    OS: Debian Linux, Bash
 
     Focus: Web Recon, OSINT, Educational Security Tools
 
